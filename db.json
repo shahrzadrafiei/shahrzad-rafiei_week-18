@@ -1,0 +1,33 @@
+{
+  "contacts": [
+    {
+      "fullName": "سارا ابراهیمی",
+      "email": "SaraEbrahimi1985@gmail.com",
+      "job": "Doctor",
+      "phone": "09123333333",
+      "id": "SO408_QHdwI"
+    },
+    {
+      "fullName": "Ali Ahmadi",
+      "email": "AliAhmadi1999@gmail.com",
+      "job": "Developer",
+      "phone": "09128563724",
+      "id": "xuDwiPNulD0"
+    },
+    {
+      "fullName": "شهلا جوادی",
+      "email": "ShahlaJavadi@gmail.com",
+      "job": "",
+      "phone": "09193333333",
+      "id": "7m1NqWnshD4"
+    },
+    {
+      "fullName": "سامان جهانبخش",
+      "email": "SamanJahan1986@gmail.com",
+      "job": "",
+      "phone": "09127656373",
+      "id": "raYvwFyLmZg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
